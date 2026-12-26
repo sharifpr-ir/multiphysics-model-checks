@@ -1,0 +1,23 @@
+check,model,quantity,unit,exact
+1,wall with a heat source,highest temperature,degC,82.5
+2,wall between two fluids,heat flux,W/m2,76.923
+2,wall between two fluids,inner face temperature,degC,17.308
+3,pipe insulation,heat loss,W/m,67.985
+3,pipe insulation,temperature at r = 75 mm,degC,112.26
+4,"pin fin, insulated tip",tip temperature,degC,83.462
+4,"pin fin, insulated tip",heat into the fin,W,2.7051
+5,"hot slab, both faces cooled to 0",centre temperature after 5 s,degC,28.727
+6,"square plate, one side at 100",centre temperature,degC,25
+6,"square plate, one side at 100","temperature at x = 0.5, y = 0.75",degC,54.053
+7,laminar flow between plates,pressure drop,Pa/m,150
+7,laminar flow between plates,highest velocity,m/s,0.075
+8,laminar flow in a pipe,pressure drop,Pa/m,32
+8,laminar flow in a pipe,highest velocity,m/s,0.2
+9,"developed pipe flow, constant wall temperature",Nusselt number,-,3.6568
+10,coaxial cable,capacitance,pF/m,99.918
+10,coaxial cable,highest field at 100 V,kV/m,159.65
+11,wire heated by a current,surface temperature,degC,242.91
+11,wire heated by a current,centre minus surface,K,0.98631
+12,bimetal strip,tip deflection,mm,1.6503
+13,reaction and diffusion in a layer,"concentration at the closed end, c/c0",-,0.2658
+13,reaction and diffusion in a layer,effectiveness,-,0.48201

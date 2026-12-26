@@ -1,0 +1,10 @@
+{
+  "title": "Multiphysics Model Checks: thirteen small models with exact answers",
+  "description": "<p>Heat transfer, laminar flow, electrostatics, Joule heating, thermal stress and reaction-diffusion problems with 22 exact values, for checking a finite element or finite volume model before it is used on a real case. Includes a short 1D finite element solver in Python that reproduces the values, notes on common causes of disagreement, and a guide in English and Persian.</p><p>Source: <a href=\"https://github.com/sharifpr-ir/multiphysics-model-checks\">https://github.com/sharifpr-ir/multiphysics-model-checks</a>. Maintained by <a href=\"https://sharifpr.ir/\">Sharif Project</a>.</p>",
+  "creators": [{"name": "Sharif Project"}],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": ["finite element method", "verification", "benchmark", "heat transfer", "multiphysics", "COMSOL", "Python"],
+  "language": "eng"
+}
